@@ -220,3 +220,4 @@ __marimo__/
 .streamlit/secrets.toml
 data/
 .DS_Store
+mart_export.csv
